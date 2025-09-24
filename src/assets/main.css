@@ -1,0 +1,159 @@
+/* Bootstrap custom gradients */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #007bff, #6610f2) !important;
+}
+
+.bg-gradient-secondary {
+  background: linear-gradient(135deg, #6c757d, #495057) !important;
+}
+
+/* Text shadow utility */
+.text-shadow {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Animation utilities */
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 53%, 80%, 100% {
+    animation-timing-function: cubic-bezier(0.215, 0.610, 0.355, 1.000);
+    transform: translate3d(0,0,0);
+  }
+  40%, 43% {
+    animation-timing-function: cubic-bezier(0.755, 0.050, 0.855, 0.060);
+    transform: translate3d(0, -8px, 0);
+  }
+  70% {
+    animation-timing-function: cubic-bezier(0.755, 0.050, 0.855, 0.060);
+    transform: translate3d(0, -4px, 0);
+  }
+  90% {
+    transform: translate3d(0,-2px,0);
+  }
+}
+
+/* Custom card styles */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Emoji sizing fix */
+.emoji {
+  font-size: 1.2em;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+/* Dark mode custom styles */
+[data-bs-theme="dark"] {
+  /* Custom background gradient for dark mode */
+  --bs-body-bg: #1a1a1a;
+  --bs-body-color: #e9ecef;
+  --bs-secondary-bg: #2d3748;
+  --bs-tertiary-bg: #374151;
+}
+
+/* Dark mode main background */
+[data-bs-theme="dark"] #app {
+  background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%) !important;
+}
+
+/* Dark mode navbar */
+[data-bs-theme="dark"] .navbar {
+  background: rgba(26, 32, 44, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Dark mode cards */
+[data-bs-theme="dark"] .card {
+  background: rgba(45, 55, 72, 0.9) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Dark mode card hover */
+[data-bs-theme="dark"] .card-hover:hover {
+  background: rgba(55, 65, 81, 0.95) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Dark mode form controls */
+[data-bs-theme="dark"] .form-control {
+  background-color: rgba(45, 55, 72, 0.8);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #e9ecef;
+}
+
+[data-bs-theme="dark"] .form-control:focus {
+  background-color: rgba(45, 55, 72, 0.9);
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Dark mode placeholders */
+[data-bs-theme="dark"] .form-control::placeholder {
+  color: rgba(233, 236, 239, 0.6);
+}
+
+/* Dark mode buttons */
+[data-bs-theme="dark"] .btn-outline-primary {
+  border-color: rgba(13, 110, 253, 0.7);
+  color: #0d6efd;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* Dark mode badges and small elements */
+[data-bs-theme="dark"] .badge.bg-light {
+  background-color: rgba(55, 65, 81, 0.8) !important;
+  color: #e9ecef !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Dark mode text colors */
+[data-bs-theme="dark"] .text-muted {
+  color: rgba(233, 236, 239, 0.7) !important;
+}
+
+[data-bs-theme="dark"] .text-dark {
+  color: #e9ecef !important;
+}
+
+/* Dark mode dropdown menus */
+[data-bs-theme="dark"] .dropdown-menu {
+  background-color: rgba(45, 55, 72, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Dark mode list groups */
+[data-bs-theme="dark"] .list-group-item {
+  background-color: rgba(45, 55, 72, 0.7);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #e9ecef;
+}
+
+/* Dark mode alerts */
+[data-bs-theme="dark"] .alert-danger {
+  background-color: rgba(220, 53, 69, 0.2);
+  border-color: rgba(220, 53, 69, 0.3);
+  color: #f8d7da;
+}
+
+/* Dark mode loading indicator */
+[data-bs-theme="dark"] .position-fixed .card.bg-primary {
+  background-color: rgba(13, 110, 253, 0.9) !important;
+}
